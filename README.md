@@ -36,7 +36,7 @@ Try this prompt after attaching the skill and your files.
 
 From a downloaded copy, run `python tools/bundle.py` to create `dist/travel-map-reels.zip`. The builder includes only the required files (`SKILL.md`, `LICENSE`, the two sample sheets, `scripts/requirements.txt` and the four scripts in `scripts/`). It excludes your trips, downloaded map, tests and rendered videos.
 
-Travel Map Reels is an independent project created and maintained by Somnath Luitel—it is not created by or affiliated with OpenAI, Anthropic or Google. It uses the open `SKILL.md` format so you can run it locally or use it with any AI assistant:
+Travel Map Reels is an independent project created and maintained by Somnath Luitel. It uses the open `SKILL.md` format so you can run it locally or use it with any AI assistant:
 
 | Tool | Suggested path |
 | --- | --- |
