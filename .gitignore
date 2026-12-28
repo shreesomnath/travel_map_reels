@@ -11,6 +11,7 @@
 /trip.csv
 *.csv
 !assets/itinerary.csv
+!assets/itinerary-simple.csv
 *.xlsx
 *.xls
 *.gpx

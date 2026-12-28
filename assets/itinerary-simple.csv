@@ -1,0 +1,5 @@
+date,origin,destination,mode
+2026-04-04,New York,Lisbon,flight
+2026-04-07,Lisbon,Porto,drive
+2026-04-09,Porto,London,flight
+2026-04-12,London,Paris,train
