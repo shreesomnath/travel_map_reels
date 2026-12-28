@@ -17,8 +17,9 @@ from pathlib import Path
 import re
 
 text = Path("SKILL.md").read_text(encoding="utf-8")
-allowed = {"assets/itinerary.csv", "scripts/requirements.txt", "scripts/fetch_map.py",
-           "scripts/reel.py", "LICENSE"}
+allowed = {"assets/itinerary.csv", "assets/itinerary-simple.csv", "scripts/requirements.txt",
+           "scripts/fetch_map.py", "scripts/reel.py", "scripts/reel_places.py",
+           "scripts/reel_photos.py", "LICENSE"}
 parts = re.findall(r"^### File — (.+?)\\n\\n```\\w+\\n(.*?)^\x60\x60\x60$", text, re.M | re.S)
 if len(parts) != len(allowed) or {key for key, _ in parts} != allowed:
     raise ValueError("Incomplete or altered appendix")
@@ -32,9 +33,10 @@ for key, data in parts:
 ```
 
 """
-FILES = {"assets/itinerary.csv":"csv", "scripts/requirements.txt":"text",
-         "scripts/fetch_map.py":"python","scripts/reel.py":"python",
-         "LICENSE":"text"}
+FILES = {"assets/itinerary.csv":"csv", "assets/itinerary-simple.csv":"csv",
+         "scripts/requirements.txt":"text", "scripts/fetch_map.py":"python",
+         "scripts/reel.py":"python", "scripts/reel_places.py":"python",
+         "scripts/reel_photos.py":"python", "LICENSE":"text"}
 if __name__ == "__main__":
     text = (ROOT/"SKILL.md").read_text(encoding="utf-8")
     mark = "## Start with"
