@@ -121,7 +121,7 @@ Run `python -m unittest discover -s tests -v` for the offline tests. Run `python
 
 **Creator and maintainer** · [Somnath Luitel](https://github.com/shreesomnath)
 
-Independent open-source project—not affiliated with OpenAI, Anthropic or Google.
+Independent open-source project.
 
 The original software and documentation are available under the [MIT License](LICENSE). Keep the copyright and permission notice with copies or substantial portions of the software. You retain your rights to your own images. Third-party materials have their own terms.
 
