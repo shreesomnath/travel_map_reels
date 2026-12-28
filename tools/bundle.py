@@ -3,8 +3,9 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = ("SKILL.md", "LICENSE", "assets/itinerary.csv",
-         "scripts/requirements.txt", "scripts/reel.py", "scripts/fetch_map.py")
+FILES = ("SKILL.md", "LICENSE", "assets/itinerary.csv", "assets/itinerary-simple.csv",
+         "scripts/requirements.txt", "scripts/reel.py", "scripts/fetch_map.py",
+         "scripts/reel_places.py", "scripts/reel_photos.py")
 
 
 def build():

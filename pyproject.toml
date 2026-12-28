@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "travel-map-reels"
+version = "1.1.0"
+description = "Turn travel dates and photos into a vertical film on a rotating globe."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Somnath Luitel" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "Pillow>=10.3,<14"]
+
+[project.optional-dependencies]
+heic = ["pillow-heif"]
+
+[project.urls]
+Homepage = "https://github.com/shreesomnath/travel_map_reels"
+
+[project.scripts]
+travel-reel = "reel:cli"
+
+[tool.setuptools]
+package-dir = { "" = "scripts" }
+py-modules = ["reel", "reel_places", "reel_photos", "fetch_map"]
